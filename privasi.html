@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kebijakan privasi Belajar Dulu</title><meta name="theme-color" content="#f8f5f2">
+<link rel="icon" href="gambar/ikon.svg" type="image/svg+xml"><link rel="stylesheet" href="gaya.css"></head>
+<body><main class="lebar kebijakan"><a href="./">Kembali ke halaman unduh</a><h1>Kebijakan privasi</h1><p id="hari"></p><div id="isi"></div></main>
+<script src="privasi.js"></script><script>
+document.getElementById('hari').textContent = 'Belajar Dulu, berlaku sejak ' + PRIVASI.HARI + '.';
+const isi = document.getElementById('isi'), buat = (t, s) => Object.assign(document.createElement(t), s ? { textContent: s } : {});
+for (const [j, x] of PRIVASI.ISI) { isi.append(buat('h2', j)); if (Array.isArray(x)) { const u = buat('ul'); x.forEach((y) => u.append(buat('li', y))); isi.append(u); } else isi.append(buat('p', x)); }
+</script></body></html>

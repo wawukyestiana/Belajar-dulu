@@ -1,0 +1,57 @@
+@font-face{font-family:Baloo;font-weight:700;src:url(font/baloo700.woff2);font-display:swap}
+@font-face{font-family:Baloo;font-weight:800;src:url(font/baloo800.woff2);font-display:swap}
+@font-face{font-family:Nunito;font-weight:400 600;src:url(font/nunito600.woff2);font-display:swap}
+@font-face{font-family:Nunito;font-weight:700 800;src:url(font/nunito800.woff2);font-display:swap}
+:root{--merah:#c8202f;--tua:#a31523;--kuning:#ffc928;--tinta:#2a1c1c;--abu:#6b5858;--latar:#f8f5f2;--garis:#e6dcd8;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--latar);color:var(--tinta);font:600 17px/1.55 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:Baloo,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,42px)}h3{font-size:22px}
+p{margin:0;max-width:62ch}
+a{color:var(--tua)}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:8px}
+.lebar{max-width:1080px;margin:0 auto;padding-inline:22px}
+.atas{background:var(--kuning)}
+.atas .lebar{display:grid;gap:36px;padding-block:32px 48px}
+.ajak{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.kunci{width:92px;height:auto;transform:rotate(-14deg);margin-left:6px}
+h1{font-size:clamp(46px,13vw,84px);letter-spacing:-.01em}
+h1 span{display:block;color:var(--tua);font-size:.62em}
+.unduh{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:400px;min-height:68px;padding:12px 24px;border-radius:22px;background:var(--merah);color:#fff;font:800 26px/1.1 Baloo,sans-serif;text-decoration:none}
+.unduh:hover{background:var(--tua)}.unduh:active{transform:scale(.98)}
+.ket{font-size:15px}
+.awas{width:100%;max-width:400px;background:var(--tinta);color:#fff;border-radius:18px;padding:16px 18px}
+.awas a{display:inline-block;margin-top:8px;padding:10px 0;color:var(--kuning);font-weight:800}
+.film{justify-self:center;width:min(100%,300px)}
+.film video{display:block;width:100%;aspect-ratio:9/16;border-radius:26px;border:7px solid var(--tinta);background:var(--tinta)}
+section{padding-block:56px}
+.layar{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:40px}
+.layar li{display:grid;gap:18px;justify-items:center}
+.layar div{display:grid;gap:4px;width:100%;max-width:340px}
+.layar img{width:min(72%,250px);height:auto;border:6px solid var(--tinta);border-radius:26px;background:#fff}
+.putih{background:#fff;border-block:1px solid var(--garis)}
+.pasang{display:grid;gap:32px;margin-top:28px}
+.pasang h3{margin-bottom:12px}
+ol.langkah{margin:0;padding:0;list-style:none;counter-reset:n;display:grid;gap:14px}
+ol.langkah li{counter-increment:n;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}
+ol.langkah li::before{content:counter(n);width:36px;height:36px;border-radius:50%;background:var(--kuning);font:800 19px/36px Baloo,sans-serif;text-align:center}
+ol.langkah span{padding-top:4px;min-width:0}
+.tombol{font:800 18px/1.2 Nunito,sans-serif;min-height:52px;padding:10px 20px;border:3px solid var(--tinta);border-radius:16px;background:none;color:inherit;cursor:pointer;margin-top:28px}
+.tombol:hover{background:var(--tinta);color:#fff}
+details{border-bottom:1px solid var(--garis)}
+summary{cursor:pointer;padding:18px 0;font-weight:800;font-size:18px}
+details p{padding-bottom:18px}details p+p{margin-top:-6px}
+.tanya{margin-top:20px;border-top:1px solid var(--garis);max-width:760px}
+.akhir{background:var(--tinta);color:#fff;padding-block:40px 48px}
+.akhir .lebar{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+.akhir .unduh{width:auto}.akhir a:not(.unduh){color:var(--kuning)}
+.kebijakan{max-width:760px;padding-block:36px 64px}.kebijakan h1{font-size:clamp(34px,8vw,52px);margin:14px 0 8px}
+.kebijakan h2{font-size:24px;margin:32px 0 8px}.kebijakan ul{margin:0;padding-left:22px;display:grid;gap:8px}
+@media(min-width:760px){
+ .atas .lebar{grid-template-columns:1.25fr 1fr;align-items:center;padding-block:52px 64px}
+ .layar{grid-template-columns:repeat(3,1fr);gap:32px}.layar li{justify-items:start;align-content:start}
+ .pasang{grid-template-columns:1fr 1fr;gap:56px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[hidden]{display:none!important}
